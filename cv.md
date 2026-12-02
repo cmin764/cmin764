@@ -11,7 +11,7 @@ Fractional AI product strategist with Python since 2007, 14+ years shipping prof
     Fractional AI Product Strategist helping startups and high-growth companies build intelligent products. Results as a Service: outcomes delivered, not hours billed.
 
     - Embedded technical partner inside your Slack, GitHub and standups, not a vendor on the outside: agent harness setup and integration, shared conventions, and AI-augmented code review.
-    - Services: technical audits and strategy (stack analysis, risk registers, roadmaps), AI product development (RAG pipelines, AI agents, full-stack delivery), and team AI engineering workshops (Claude Code, Cursor, Blugen).
+    - Services: technical audits and strategy (stack analysis, risk registers, roadmaps), AI product development (RAG pipelines, AI agents, full-stack delivery), and team AI engineering workshops (Claude Code, Grok Build, Blugen).
 
     Sweet spot in hrtech, fintech, healthtech/biotech, cybersecurity, IoT, eCommerce and iGaming. Solid open-source background. Blugen™: spec-driven, blueprint-first AI development that wraps non-deterministic generation in deterministic specs for reproducible, production-grade output. Client work is yours; methods are licensed, never sold twice ([Background IP](https://www.wandercode.ltd/ip)).
 
@@ -170,7 +170,7 @@ Fractional AI product strategist with Python since 2007, 14+ years shipping prof
 1. **AI & agentic engineering**, from strategy to production:
 
     - harness-only development since summer 2025: not a single line of code written by hand. Every change runs through an agent harness, because its guardrails, context and review loop make it safer than typing
-    - building harnesses (Claude Code, Cursor, Codex, Devin): custom agents, skills, hooks, guards and MCP connectors, packaged as plugins, with cost tracking
+    - building harnesses (Claude Code, Grok Build, Codex, Devin): custom agents, skills, hooks, guards and MCP connectors, packaged as plugins, with cost tracking
     - go-to harness plugins: ponytail, RTK, claude-mem, caveman, graft
     - agent teams and sub-agents: delegating the work to teams of agents that communicate and self-organize until the goal is met, converging their PRs into mergeable, production-ready contributions, with humans owning review and merge
     - spec-to-PR flow: research, approved blueprint, tests, review
@@ -235,7 +235,7 @@ Fractional AI product strategist with Python since 2007, 14+ years shipping prof
     - Cloud: AWS (Fargate, RDS, SES), Terraform, Google Cloud (App Engine, Firestore, Functions, Tasks, Crons, APIs), Heroku, Vercel
     - Deployment: Docker, Compose, Swarm, Kubernetes (Helm)
     - Payments and delivery: Stripe, GitHub Actions, CodeRabbit, Linear (tickets, weekly cycles)
-    - Tools: Claude Code, Codex, Devin, Cursor, PyCharm, VSCode, Vim, Git (git-flow, Actions), gunicorn/uvicorn, nginx, docker[-compose], kubectl, invoke, fabric
+    - Tools: Claude Code, Codex, Devin, Grok Build (formerly Cursor), PyCharm, VSCode, Vim, Git (git-flow, Actions), gunicorn/uvicorn, nginx, docker[-compose], kubectl, invoke, fabric
 
 ## IV. Bragging Rights
 

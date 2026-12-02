@@ -14,7 +14,7 @@ Building intelligent products and automation for startups and fast-moving teams.
 
 ### AI & Automation
 
-- Agent harnesses (Claude Code, Cursor, MCP), multi-agent workflows, RAG and LLM APIs
+- Agent harnesses (Claude Code, Grok Build, MCP), multi-agent workflows, RAG and LLM APIs
 - Robot Framework, RPA libraries, web/desktop automation, OCR, intelligent document processing
 
 ### Backend

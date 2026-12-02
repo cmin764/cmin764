@@ -140,7 +140,7 @@ Ratings across five review cycles, all at Greatly Exceeds Expectations or above:
 
 ### How I Operate with AI
 
-- **Harness-only since summer 2025.** Not a single line of code written by hand: every change runs through an agent harness (Claude Code, Cursor, Codex, Devin), because its guardrails, context and review loop are safer than typing. Custom agents, skills, hooks, guards and MCP connectors are packaged as plugins; go-to plugins are ponytail, RTK, claude-mem, caveman and graft.
+- **Harness-only since summer 2025.** Not a single line of code written by hand: every change runs through an agent harness (Claude Code, Grok Build, Codex, Devin), because its guardrails, context and review loop are safer than typing. Custom agents, skills, hooks, guards and MCP connectors are packaged as plugins; go-to plugins are ponytail, RTK, claude-mem, caveman and graft.
 - **Agent teams.** Work is delegated to teams of agents and sub-agents that communicate and self-organize until the goal is met, converging PRs into mergeable, production-ready contributions. Humans own review and merge.
 - **Metric first.** AI SDLC work starts from a business-relevant baseline, so adoption is measured against revenue and ROI, not activity. Prompt engineering is paired with context engineering.
 - **Built here first, on personal time.** The dev-workflow package (10 agent roles, 7 skills, 3 team shapes) lives in a private, all-rights-reserved repo, not extracted from client work.
@@ -164,7 +164,7 @@ Angel Squad (Hustle Fund) application marks the shift from selling time to deplo
 
 **Blugen™: blueprint-first AI development:**
 
-Blueprint-driven AI development (Claude Code + Cursor + MCPs). AI amplifies systematized thinking. Teachable and licensable to client engagements as background methodology, distinct from client-specific deliverables. Selling outcomes, not hours.
+Blueprint-driven AI development (Claude Code + Grok Build + MCPs). AI amplifies systematized thinking. Teachable and licensable to client engagements as background methodology, distinct from client-specific deliverables. Selling outcomes, not hours.
 
 The core paradox: AI generation is inherently non-deterministic, same prompt, different output every time. Blugen solves this by wrapping non-deterministic generation in deterministic blueprints. The AI improvises within rails. The output is production-grade, reproducible, auditable. That's the IP.
 
@@ -278,7 +278,7 @@ The structure actually used across every serious opportunity conversation, recon
 6. Mission with teeth, a non-generic answer to "what wouldn't you abandon for money"
 7. Anti-criteria disclosed
 8. Runway/financial transparency, no deflecting
-9. AI-native process, Claude Code/Cursor-driven work shown openly, not treated as a red flag
+9. AI-native process, Claude Code/Grok Build-driven work shown openly, not treated as a red flag
 10. Genuine outreach, ideally a warm referral over cold/templated recruiting
 
 **Pattern in actual wins:** contractor/B2B structure always, a named reachable individual driving the process, product- or AI-adjacent scope with fast visible impact. None required office presence or fixed hours.
@@ -441,7 +441,7 @@ Node.js, Express, Nest, gRPC, Protocol Buffers
 
 **AI Tooling:**
 
-Claude Code (custom agents, skills, hooks, plugins, sub-agents, agent teams), Codex, Devin, MCP (Model Context Protocol), Cursor
+Claude Code (custom agents, skills, hooks, plugins, sub-agents, agent teams), Codex, Devin, MCP (Model Context Protocol), Grok Build
 
 **AI Workflow Intensity (Nov 2025 - Jan 2026):**
 
@@ -463,7 +463,7 @@ Personal preferences when I have a choice. Client tools are what they are.
 
 | Category | Ideal | Acceptable | Tolerated |
 |----------|-------|------------|-----------|
-| **Code Editors** | Claude Code, Cursor, Codex, Devin | PyCharm, VSCode, Vim | Notepad[++] |
+| **Code Editors** | Claude Code, Grok Build, Codex, Devin | PyCharm, VSCode, Vim | Notepad[++] |
 | **Documentation** | Markdown | Text | reStructuredText |
 | **Version Control** | GitHub | GitLab | Bitbucket |
 | **Knowledge Base** | Notion | Coda | Confluence |
