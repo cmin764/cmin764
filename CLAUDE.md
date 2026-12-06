@@ -21,7 +21,7 @@ travel.md  (independent)
 
 3. **`README.md`** is the public-facing surface. Rendered at `github.com/cmin764`. Extract only the essential from `cv.md`, current role, stack highlights, notable links. It is a teaser, not a biography.
 
-4. **`travel.md`** is an independent ledger of countries and date ranges visited. Update it when travel changes. The country count at the bottom should stay in sync with the list.
+4. **`travel.md`** is an independent ledger of countries and date ranges visited. Update it when travel changes. The country count at the bottom should stay in sync with the list. It also holds the short `## Traveler profile` the travel-planner skill reads, so keep it brief and free of documents, addresses and money figures.
 
 ## CV PDF Build
 

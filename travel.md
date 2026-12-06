@@ -214,9 +214,14 @@ _(not all tracked)_
 
 Default preferences for trip planning (read by the travel-planner skill).
 
-- Slow travel: few bases, at least 3 nights each, light arrival and departure days.
-- Reliable WiFi is required for remote work.
-- Public transport over rental cars.
-- Private, quiet accommodation in residential areas.
-- Nature, wildlife and local food over tourist zones.
-- Check neighborhood safety and baggage allowance before booking.
+- Couple, both full-time remote, slow travel about 5 months a year. Clients are mostly EU, with occasional US or AU calls.
+- Day anchors: up 06:00, bed 22:00, brunch 10-11, dinner 18-19, a daily 30-60 min rest or meditation, one ~4h work burst. Only calls need to overlap client hours.
+- Few bases, at least 3 nights each: one active day, then one rest day. Travel days fall on weekends.
+- Uninterrupted connectivity is non-negotiable: proven WiFi plus an eSIM or local SIM backup at every base.
+- Cash planned ahead for minimal fees and best FX: multi-currency cards, decline dynamic currency conversion.
+- Private, bright, quiet, safe residential stays. Never hostels or dorm wings. HomeExchange first, then Airbnb, then Booking.com.
+- No price ceiling: value per night decides.
+- Public transport and ride-hailing. Scooter or car only where transit fails (rural, coastal).
+- Luggage: a carry-on trolley, a backpack and a camera bag each.
+- Into wildlife and landscape photography (drone where legal), beginner surf, seafood, historic cafes and markets.
+- Avoid party zones and mass tours. Check neighborhood safety and baggage allowance before booking.
